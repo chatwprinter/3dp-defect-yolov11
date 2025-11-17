@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['Cracking', 'Spagatti', 'kein-problem', 'stringing', 'warping']
+
+roboflow:
+  workspace: pp-oyw0i
+  project: 3d-ho5at-cavbg
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/pp-oyw0i/3d-ho5at-cavbg/dataset/1
